@@ -1,0 +1,16 @@
+---
+import Icon from './Icon.astro';
+import Media from './Media.astro';
+import type {Project} from '../data/site';
+interface Props {project:Project; index?:number}
+const {project:p}=Astro.props;
+---
+<article class="project" data-project={p.slug}>
+ <header class="project-heading"><div><span class="eyebrow">{p.category}</span><h3><a href={`/projects/${p.slug}/`}>{p.title}</a></h3></div><span class="sample-chip">Sample concept</span></header>
+ <div class="gallery" aria-label={`${p.title} sample gallery`} tabindex="0">{p.images.map((image,i)=><Media image={image} alt={`Sample architectural interior, ${p.title}, mood ${i+1}; not Gurbani Interiors work`} sizes="(max-width: 767px) 100vw, 48vw"/>)}</div>
+ <div class="gallery-tools"><button data-gallery="-1" aria-label={`Previous image for ${p.title}`}><Icon name="previous"/></button><span><span data-position>1</span> / {p.images.length}</span><button data-gallery="1" aria-label={`Next image for ${p.title}`}><Icon name="next"/></button></div>
+ <div class="actions"><button data-like={p.slug} aria-label={`Like ${p.title} on this device`} aria-pressed="false"><Icon name="like"/></button><button data-comment={p.slug} aria-label={`Comments for ${p.title}`}><Icon name="message"/></button><a href={`/contact/?project=${p.slug}`} aria-label={`Enquire about ${p.title}`}><Icon name="arrow"/></a><button data-share={`/projects/${p.slug}/`} aria-label={`Share ${p.title}`}><Icon name="share"/></button><button class="save" data-save={p.slug} aria-label={`Save ${p.title} on this device`} aria-pressed="false"><Icon name="save"/></button></div>
+ <details><summary>{p.description} <span>Read more</span></summary><p>{p.detail}</p><p>Fictional design study with licensed stock imagery. It is not a completed Gurbani Interiors project.</p></details>
+ <a class="text-link" href={`/projects/${p.slug}/`}>Explore the design <span>&#8599;</span></a>
+</article>
+

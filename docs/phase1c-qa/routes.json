@@ -1,0 +1,703 @@
+{
+  "checks": [
+    {
+      "route": "/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/work/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/work/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/work/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/about/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/about/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/about/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/reviews/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/reviews/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/reviews/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/contact/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/contact/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/contact/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/online-interior-design-consultation/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/online-interior-design-consultation/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/online-interior-design-consultation/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/saved-designs/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/saved-designs/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/saved-designs/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/interior-designer-in-sirsa-haryana/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/interior-designer-in-sirsa-haryana/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/interior-designer-in-sirsa-haryana/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/sitemap/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/sitemap/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/sitemap/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/projects/the-quiet-residence/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/projects/the-quiet-residence/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/projects/the-quiet-residence/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/projects/warmth-in-balance/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/projects/warmth-in-balance/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/projects/warmth-in-balance/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/projects/the-material-edit/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/projects/the-material-edit/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/projects/the-material-edit/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/projects/room-for-pause/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/projects/room-for-pause/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/projects/room-for-pause/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/residential-interiors/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/residential-interiors/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/residential-interiors/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/architectural-design/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/architectural-design/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/architectural-design/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/commercial-interiors/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/commercial-interiors/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/commercial-interiors/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/3d-visualisation/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/3d-visualisation/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/services/3d-visualisation/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/privacy-policy/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/privacy-policy/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/privacy-policy/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/cookie-policy/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/cookie-policy/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/cookie-policy/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/cookie-preferences/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/cookie-preferences/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/cookie-preferences/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/terms-and-conditions/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/terms-and-conditions/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/terms-and-conditions/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/disclaimer/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/disclaimer/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/disclaimer/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/copyright-and-intellectual-property/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/copyright-and-intellectual-property/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/copyright-and-intellectual-property/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/consultation-policy/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/consultation-policy/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/consultation-policy/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/comment-guidelines/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/comment-guidelines/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/comment-guidelines/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/privacy-rights-and-grievances/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/privacy-rights-and-grievances/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/privacy-rights-and-grievances/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/accessibility-statement/",
+      "width": 320,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/accessibility-statement/",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/accessibility-statement/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/missing-page/",
+      "width": 320,
+      "status": 404,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/missing-page/",
+      "width": 768,
+      "status": 404,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    },
+    {
+      "route": "/missing-page/",
+      "width": 1440,
+      "status": 404,
+      "overflow": false,
+      "h1": 1,
+      "violations": []
+    }
+  ],
+  "storyAxe": [],
+  "carouselSlide": "2",
+  "whatsappLink": "https://wa.me/?text=Gurbani%20Interiors%20%C2%B7%20Sample%20design%20http%3A%2F%2Flocalhost%3A4321%2Fprojects%2Fthe-quiet-residence%2F"
+}

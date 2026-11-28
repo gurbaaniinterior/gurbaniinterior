@@ -1,0 +1,14 @@
+node_modules
+dist
+.astro
+.wrangler
+.tools
+.tmp
+.cache
+.venv*
+package-lock.json
+docs/research.json
+
+docs/phase1b-qa/
+
+docs/phase1c-qa/

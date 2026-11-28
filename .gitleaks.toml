@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Generated local tooling and build state, never application source"
+paths = ['''(^|[\\/])(node_modules|\.venv-dev|\.tools|\.tmp|\.wrangler|\.astro|dist|\.git)[\\/]''']

@@ -1,0 +1,6 @@
+# Local emulator only. Never insert production credentials in this file.
+APP_ENV=local
+# Future runtime secrets are set via Cloudflare production secret storage.
+# TURNSTILE_SECRET_KEY=
+# ACCESS_TEAM_DOMAIN=
+# ACCESS_AUDIENCE=

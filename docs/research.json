@@ -1,0 +1,356 @@
+[
+  {
+    "repo": "withastro/astro",
+    "url": "https://github.com/withastro/astro",
+    "archived": false,
+    "pushed_at": "2026-11-27T00:13:35Z",
+    "default_branch": "main",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "commit_url": "https://github.com/withastro/astro/commits/main"
+  },
+  {
+    "repo": "facebook/react",
+    "url": "https://github.com/react/react",
+    "archived": false,
+    "pushed_at": "2026-11-26T17:11:03Z",
+    "default_branch": "main",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit_url": "https://github.com/react/react/commits/main"
+  },
+  {
+    "repo": "tailwindlabs/tailwindcss",
+    "url": "https://github.com/tailwindlabs/tailwindcss",
+    "archived": false,
+    "pushed_at": "2026-11-25T14:45:56Z",
+    "default_branch": "main",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit_url": "https://github.com/tailwindlabs/tailwindcss/commits/main"
+  },
+  {
+    "repo": "honojs/hono",
+    "url": "https://github.com/honojs/hono",
+    "archived": false,
+    "pushed_at": "2026-11-26T21:18:38Z",
+    "default_branch": "main",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit_url": "https://github.com/honojs/hono/commits/main"
+  },
+  {
+    "repo": "cloudflare/workers-sdk",
+    "url": "https://github.com/cloudflare/workers-sdk",
+    "archived": false,
+    "pushed_at": "2026-11-27T08:32:48Z",
+    "default_branch": "main",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "commit_url": "https://github.com/cloudflare/workers-sdk/commits/main"
+  },
+  {
+    "repo": "cloudflare/skills",
+    "url": "https://github.com/cloudflare/skills",
+    "archived": false,
+    "pushed_at": "2026-11-25T19:35:41Z",
+    "default_branch": "main",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "commit_url": "https://github.com/cloudflare/skills/commits/main"
+  },
+  {
+    "repo": "drizzle-team/drizzle-orm",
+    "url": "https://github.com/drizzle-team/drizzle-orm",
+    "archived": false,
+    "pushed_at": "2026-11-25T22:28:15Z",
+    "default_branch": "main",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "commit_url": "https://github.com/drizzle-team/drizzle-orm/commits/main"
+  },
+  {
+    "repo": "shadcn-ui/ui",
+    "url": "https://github.com/shadcn-ui/ui",
+    "archived": false,
+    "pushed_at": "2026-11-27T08:19:49Z",
+    "default_branch": "main",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit_url": "https://github.com/shadcn-ui/ui/commits/main"
+  },
+  {
+    "repo": "motiondivision/motion",
+    "url": "https://github.com/motiondivision/motion",
+    "archived": false,
+    "pushed_at": "2026-11-26T15:35:10Z",
+    "default_branch": "main",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit_url": "https://github.com/motiondivision/motion/commits/main"
+  },
+  {
+    "repo": "greensock/GSAP",
+    "url": "https://github.com/greensock/GSAP",
+    "archived": false,
+    "pushed_at": "2026-11-04T00:56:41Z",
+    "default_branch": "master",
+    "license": null,
+    "commit_url": "https://github.com/greensock/GSAP/commits/master"
+  },
+  {
+    "repo": "davidjerleke/embla-carousel",
+    "url": "https://github.com/davidjerleke/embla-carousel",
+    "archived": false,
+    "pushed_at": "2026-11-01T12:48:18Z",
+    "default_branch": "master",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit_url": "https://github.com/davidjerleke/embla-carousel/commits/master"
+  },
+  {
+    "repo": "lucide-icons/lucide",
+    "url": "https://github.com/lucide-icons/lucide",
+    "archived": false,
+    "pushed_at": "2026-11-27T09:11:49Z",
+    "default_branch": "main",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "commit_url": "https://github.com/lucide-icons/lucide/commits/main"
+  },
+  {
+    "repo": "darkroomengineering/lenis",
+    "url": "https://github.com/darkroomengineering/lenis",
+    "archived": false,
+    "pushed_at": "2026-11-26T17:53:22Z",
+    "default_branch": "main",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit_url": "https://github.com/darkroomengineering/lenis/commits/main"
+  },
+  {
+    "repo": "dimsemenov/PhotoSwipe",
+    "url": "https://github.com/dimsemenov/PhotoSwipe",
+    "archived": false,
+    "pushed_at": "2025-12-04T07:31:46Z",
+    "default_branch": "master",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit_url": "https://github.com/dimsemenov/PhotoSwipe/commits/master"
+  },
+  {
+    "repo": "instaloader/instaloader",
+    "url": "https://github.com/instaloader/instaloader",
+    "archived": false,
+    "pushed_at": "2026-11-01T19:20:46Z",
+    "default_branch": "master",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit_url": "https://github.com/instaloader/instaloader/commits/master"
+  },
+  {
+    "repo": "mikf/gallery-dl",
+    "url": "https://github.com/mikf/gallery-dl",
+    "archived": false,
+    "pushed_at": "2026-11-21T10:03:05Z",
+    "default_branch": "master",
+    "license": {
+      "key": "gpl-2.0",
+      "name": "GNU General Public License v2.0",
+      "spdx_id": "GPL-2.0",
+      "url": "https://api.github.com/licenses/gpl-2.0",
+      "node_id": "MDc6TGljZW5zZTg="
+    },
+    "commit_url": "https://github.com/mikf/gallery-dl/commits/master"
+  },
+  {
+    "repo": "lovell/sharp",
+    "url": "https://github.com/lovell/sharp",
+    "archived": false,
+    "pushed_at": "2026-11-27T08:25:30Z",
+    "default_branch": "main",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "commit_url": "https://github.com/lovell/sharp/commits/main"
+  },
+  {
+    "repo": "FFmpeg/FFmpeg",
+    "url": "https://github.com/FFmpeg/FFmpeg",
+    "archived": false,
+    "pushed_at": "2026-11-27T03:08:35Z",
+    "default_branch": "master",
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "commit_url": "https://github.com/FFmpeg/FFmpeg/commits/master"
+  },
+  {
+    "repo": "microsoft/playwright",
+    "url": "https://github.com/microsoft/playwright",
+    "archived": false,
+    "pushed_at": "2026-11-27T08:47:49Z",
+    "default_branch": "main",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "commit_url": "https://github.com/microsoft/playwright/commits/main"
+  },
+  {
+    "repo": "vitest-dev/vitest",
+    "url": "https://github.com/vitest-dev/vitest",
+    "archived": false,
+    "pushed_at": "2026-11-27T08:25:21Z",
+    "default_branch": "main",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit_url": "https://github.com/vitest-dev/vitest/commits/main"
+  },
+  {
+    "repo": "colinhacks/zod",
+    "url": "https://github.com/colinhacks/zod",
+    "archived": false,
+    "pushed_at": "2026-11-22T20:47:43Z",
+    "default_branch": "main",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit_url": "https://github.com/colinhacks/zod/commits/main"
+  },
+  {
+    "repo": "dequelabs/axe-core",
+    "url": "https://github.com/dequelabs/axe-core",
+    "archived": false,
+    "pushed_at": "2026-11-25T12:34:16Z",
+    "default_branch": "develop",
+    "license": {
+      "key": "mpl-2.0",
+      "name": "Mozilla Public License 2.0",
+      "spdx_id": "MPL-2.0",
+      "url": "https://api.github.com/licenses/mpl-2.0",
+      "node_id": "MDc6TGljZW5zZTE0"
+    },
+    "commit_url": "https://github.com/dequelabs/axe-core/commits/develop"
+  },
+  {
+    "repo": "GoogleChrome/lighthouse-ci",
+    "url": "https://github.com/GoogleChrome/lighthouse-ci",
+    "archived": false,
+    "pushed_at": "2026-11-17T18:37:57Z",
+    "default_branch": "main",
+    "license": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "spdx_id": "Apache-2.0",
+      "url": "https://api.github.com/licenses/apache-2.0",
+      "node_id": "MDc6TGljZW5zZTI="
+    },
+    "commit_url": "https://github.com/GoogleChrome/lighthouse-ci/commits/main"
+  },
+  {
+    "repo": "gitleaks/gitleaks",
+    "url": "https://github.com/gitleaks/gitleaks",
+    "archived": false,
+    "pushed_at": "2026-11-25T04:13:57Z",
+    "default_branch": "master",
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "commit_url": "https://github.com/gitleaks/gitleaks/commits/master"
+  }
+]

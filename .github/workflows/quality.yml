@@ -1,0 +1,38 @@
+name: Foundation quality
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: quality-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ASTRO_TELEMETRY_DISABLED: '1'
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, resolved from official API
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24.20.0'
+      - run: npm ci
+      - run: npm run check
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - run: node scripts/seed-poc.mjs
+      - run: npm run poc
+      - run: npm audit --audit-level=high
+      - run: python3 scripts/install-gitleaks.py
+      - run: .tools/gitleaks/gitleaks git . --redact --no-banner --log-opts=--all
+# Quality only: no deployment, cloud credentials, external accounts or artifacts.
+# Before remote activation, review owner quotas. The Linux scanner archive is
+# pinned and checksum-verified; CI itself has not been run on GitHub in Phase 0.

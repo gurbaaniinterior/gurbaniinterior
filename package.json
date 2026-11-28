@@ -1,0 +1,41 @@
+{
+  "name": "gurbani-interiors-foundation",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.20.0 <25"
+  },
+  "scripts": {
+    "build": "node scripts/astro.mjs build",
+    "check": "node scripts/astro.mjs check && tsc --noEmit -p tsconfig.worker.json",
+    "lint": "eslint worker tests scripts",
+    "format:check": "prettier --check .",
+    "test": "node --test tests/*.test.mjs",
+    "poc": "node scripts/poc.mjs",
+    "media": "node scripts/media.mjs",
+    "dev:worker": "wrangler dev --local --ip 127.0.0.1",
+    "audit": "npm audit --omit=optional",
+    "preview": "node scripts/preview.mjs",
+    "qa:frontend": "node scripts/phase1b-qa.mjs && node scripts/phase1b-routes.mjs",
+    "qa:lighthouse": "node scripts/phase1b-lighthouse.mjs"
+  },
+  "dependencies": {
+    "hono": "4.13.23"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@cloudflare/workers-types": "5.20261127.1",
+    "@eslint/js": "10.0.1",
+    "astro": "7.4.13",
+    "axe-core": "4.14.1",
+    "eslint": "10.15.0",
+    "lighthouse": "13.6.0",
+    "playwright": "1.65.1",
+    "prettier": "3.10.1",
+    "sharp": "0.35.5",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0",
+    "wrangler": "4.168.0"
+  }
+}

@@ -1,0 +1,7 @@
+---
+import icons from '../data/icons.json';
+interface Props { name: string }
+const {name}=Astro.props;
+const paths: Record<string,string> = icons;
+---
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={paths[name] ?? paths.arrow}/>

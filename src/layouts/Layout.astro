@@ -1,0 +1,23 @@
+---
+import '../styles/site.css';
+import {logoUrl,imageUrl} from '../data/media';
+import Icon from '../components/Icon.astro';
+import {origin,policies} from '../data/site';
+interface Props { title:string; description?:string | undefined }
+const {title,description='Explore thoughtful architecture, interiors and personalised spaces with Gurbani Interiors. Local design prototype with clearly labelled sample content.'}=Astro.props;
+const path=Astro.url.pathname;
+const active=(href:string)=>path===href||(href==='/work/'&&path.startsWith('/projects/'))||(href==='/services/'&&path.startsWith('/services/'));
+const nav: [string,string,string][] =[['/','Home','home'],['/work/','Work','work'],['/services/','Services','services'],['/reviews/','Reviews','reviews'],['/about/','About','about']];
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><meta name="robots" content="noindex,nofollow"/><meta name="theme-color" content="#F6F6F0"/><title>{title} | Gurbani Interiors</title><meta name="description" content={description}/><link rel="canonical" href={new URL(path,origin)}/><meta property="og:title" content={`${title} | Gurbani Interiors`}/><meta property="og:description" content={description}/><meta property="og:type" content="website"/><meta property="og:url" content={new URL(path,origin)}/><meta property="og:image" content={`${origin}${imageUrl(0,'social','jpg')}`}/><link rel="icon" href={logoUrl}/></head>
+<body data-route={path}><a class="skip" href="#main">Skip to content</a><header class="site-header"><a class="logo" href="/" aria-label="Gurbani Interiors home"><img src={logoUrl} width="54" height="54" alt=""/><span>Gurbani <small>INTERIORS</small></span></a><nav class="desktop-nav" aria-label="Main navigation">{nav.filter(n=>n[1]!=='Reviews').map(([href,label])=><a href={href} aria-current={active(href)?'page':undefined}>{label}</a>)}<a href="/contact/" aria-current={path==='/contact/'?'page':undefined}>Contact</a></nav><a class="button header-cta" href="/online-interior-design-consultation/">Book consultation <Icon name="arrow"/></a><a class="mobile-message" href="/contact/" aria-label="Make an enquiry"><Icon name="message"/></a></header>
+<main id="main"><slot/></main>
+<footer class="footer"><div class="footer-top"><p class="display">A space.<br/>A fresh start.</p><a class="button light" href="/contact/">Start a conversation <Icon name="arrow"/></a></div><div class="footer-grid"><div><h2>Gurbani Interiors</h2><p>Architecture. Interiors. Thoughtful living.</p><p>Sirsa, Haryana</p></div><div><a href="/work/">Explore work</a><a href="/services/">Our services</a><a href="/about/">The studio</a><a href="/saved-designs/">Saved designs</a></div><div><a href="/interior-designer-in-sirsa-haryana/">Design in Sirsa</a><a href="/online-interior-design-consultation/">Online consultation</a><a href="/reviews/">Reviews</a><a href="/sitemap/">Sitemap</a></div></div><details class="policy-links"><summary>Policies & accessibility · draft templates</summary><div>{policies.map(([slug,label])=><a href={`/${slug}/`}>{label}</a>)}</div></details><div class="footer-note"><span>© {new Date().getFullYear()} Gurbani Interiors</span><span>Local design prototype. Stock imagery, not completed studio work.</span></div></footer>
+<nav class="bottom-nav" aria-label="Mobile navigation">{nav.map(([href,label,icon])=><a href={href} aria-current={active(href)?'page':undefined}><Icon name={icon}/><span>{label}</span></a>)}</nav>
+<div class="toast" role="status" aria-live="polite"></div>
+<dialog id="viewer" aria-labelledby="viewer-title"><div class="viewer-top"><span id="viewer-title"></span><button data-close aria-label="Close viewer"><Icon name="close"/></button></div><div class="story-progress" aria-hidden="true"></div><div id="viewer-media"></div><div class="viewer-info"><p id="viewer-caption"></p><p class="sample-label">Sample imagery · Not studio work</p><div class="viewer-controls"><button data-prev aria-label="Previous design"><Icon name="previous"/></button><button data-pause>Pause</button><button data-next aria-label="Next design"><Icon name="next"/></button><button data-mute hidden>Unmute</button><button data-viewer-share>Share</button><button data-viewer-save>Save</button><a id="viewer-enquiry" href="/contact/">Enquire &#8599;</a></div></div></dialog>
+<dialog id="utility" aria-labelledby="utility-title"><button data-utility-close class="utility-close" aria-label="Close dialog"><Icon name="close"/></button><h2 id="utility-title"></h2><div id="utility-content"></div></dialog>
+<script>import '../client/site';</script></body></html>
+
+
+

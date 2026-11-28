@@ -1,0 +1,7 @@
+---
+import {imageAssets} from '../data/media';
+interface Props {image:number;alt:string;eager?:boolean;sizes?:string;class?:string}
+const {image,alt,eager=false,sizes='(max-width: 767px) 100vw, 65vw',class:cls}=Astro.props;
+const {base,width,height}=imageAssets[image]!;
+---
+<picture class={cls}><source type="image/webp" srcset={`${base}thumbnail.webp 480w, ${base}mobile.webp 900w, ${base}desktop.webp 1600w`} sizes={sizes}/><img src={`${base}mobile.webp`} srcset={`${base}thumbnail.webp 480w, ${base}mobile.webp 900w, ${base}desktop.webp 1600w`} sizes={sizes} alt={alt} width={width} height={height} loading={eager?'eager':'lazy'} fetchpriority={eager?'high':'auto'} decoding="async"/></picture>

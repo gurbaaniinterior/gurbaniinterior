@@ -1,0 +1,633 @@
+{
+  "engine": "msedge headless, fresh context; no CSP bypass",
+  "results": [
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "h1": 1,
+      "images": 21,
+      "broken": [],
+      "smallTargets": [
+        {
+          "name": "Explore the journal",
+          "w": 125,
+          "h": 27
+        },
+        {
+          "name": "Your saved designs",
+          "w": 32,
+          "h": 32
+        },
+        {
+          "name": "The quiet residence",
+          "w": 136,
+          "h": 22
+        },
+        {
+          "name": "Previous image for The quiet residence",
+          "w": 32,
+          "h": 33
+        },
+        {
+          "name": "Next image for The quiet residence",
+          "w": 32,
+          "h": 33
+        },
+        {
+          "name": "Explore the design ↗",
+          "w": 358,
+          "h": 36
+        },
+        {
+          "name": "Warmth in balance",
+          "w": 127,
+          "h": 22
+        },
+        {
+          "name": "Previous image for Warmth in balance",
+          "w": 32,
+          "h": 33
+        },
+        {
+          "name": "Next image for Warmth in balance",
+          "w": 32,
+          "h": 33
+        },
+        {
+          "name": "Explore the design ↗",
+          "w": 358,
+          "h": 36
+        },
+        {
+          "name": "The material edit",
+          "w": 114,
+          "h": 22
+        },
+        {
+          "name": "Previous image for The material edit",
+          "w": 32,
+          "h": 33
+        },
+        {
+          "name": "Next image for The material edit",
+          "w": 32,
+          "h": 33
+        },
+        {
+          "name": "Explore the design ↗",
+          "w": 358,
+          "h": 36
+        },
+        {
+          "name": "Room for pause",
+          "w": 107,
+          "h": 22
+        },
+        {
+          "name": "Previous image for Room for pause",
+          "w": 32,
+          "h": 33
+        },
+        {
+          "name": "Next image for Room for pause",
+          "w": 32,
+          "h": 33
+        },
+        {
+          "name": "Explore the design ↗",
+          "w": 358,
+          "h": 36
+        },
+        {
+          "name": "Explore work",
+          "w": 165,
+          "h": 32
+        },
+        {
+          "name": "Our services",
+          "w": 165,
+          "h": 32
+        },
+        {
+          "name": "The studio",
+          "w": 165,
+          "h": 32
+        },
+        {
+          "name": "Saved designs",
+          "w": 165,
+          "h": 32
+        },
+        {
+          "name": "Design in Sirsa",
+          "w": 165,
+          "h": 32
+        },
+        {
+          "name": "Online consultation",
+          "w": 165,
+          "h": 32
+        },
+        {
+          "name": "Reviews",
+          "w": 165,
+          "h": 32
+        },
+        {
+          "name": "Sitemap",
+          "w": 165,
+          "h": 32
+        },
+        {
+          "name": "Privacy Policy",
+          "w": 62,
+          "h": 16
+        },
+        {
+          "name": "Cookie Policy",
+          "w": 61,
+          "h": 16
+        },
+        {
+          "name": "Cookie Preferences",
+          "w": 90,
+          "h": 16
+        },
+        {
+          "name": "Terms and Conditions",
+          "w": 100,
+          "h": 16
+        },
+        {
+          "name": "Disclaimer",
+          "w": 48,
+          "h": 16
+        },
+        {
+          "name": "Copyright and Intellectual Property",
+          "w": 161,
+          "h": 16
+        },
+        {
+          "name": "Consultation Policy",
+          "w": 90,
+          "h": 16
+        },
+        {
+          "name": "Comment Guidelines",
+          "w": 96,
+          "h": 16
+        },
+        {
+          "name": "Privacy Rights and Grievances",
+          "w": 137,
+          "h": 16
+        },
+        {
+          "name": "Accessibility Statement",
+          "w": 109,
+          "h": 16
+        }
+      ],
+      "performance": [
+        {
+          "domContentLoaded": 105.5,
+          "load": 214.59999999962747
+        }
+      ],
+      "resources": 145698,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "h1": 1,
+      "images": 21,
+      "broken": [],
+      "smallTargets": [
+        {
+          "name": "Home",
+          "w": 32,
+          "h": 43
+        },
+        {
+          "name": "Work",
+          "w": 28,
+          "h": 43
+        },
+        {
+          "name": "Services",
+          "w": 47,
+          "h": 43
+        },
+        {
+          "name": "About",
+          "w": 34,
+          "h": 43
+        },
+        {
+          "name": "Contact",
+          "w": 46,
+          "h": 43
+        },
+        {
+          "name": "The quiet residence",
+          "w": 182,
+          "h": 30
+        },
+        {
+          "name": "Previous image for The quiet residence",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "Next image for The quiet residence",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "Warmth in balance",
+          "w": 171,
+          "h": 30
+        },
+        {
+          "name": "Previous image for Warmth in balance",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "Next image for Warmth in balance",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "The material edit",
+          "w": 153,
+          "h": 30
+        },
+        {
+          "name": "Previous image for The material edit",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "Next image for The material edit",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "Room for pause",
+          "w": 145,
+          "h": 30
+        },
+        {
+          "name": "Previous image for Room for pause",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "Next image for Room for pause",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "Explore work",
+          "w": 153,
+          "h": 33
+        },
+        {
+          "name": "Our services",
+          "w": 153,
+          "h": 33
+        },
+        {
+          "name": "The studio",
+          "w": 153,
+          "h": 33
+        },
+        {
+          "name": "Saved designs",
+          "w": 153,
+          "h": 33
+        },
+        {
+          "name": "Design in Sirsa",
+          "w": 153,
+          "h": 33
+        },
+        {
+          "name": "Online consultation",
+          "w": 153,
+          "h": 33
+        },
+        {
+          "name": "Reviews",
+          "w": 153,
+          "h": 33
+        },
+        {
+          "name": "Sitemap",
+          "w": 153,
+          "h": 33
+        },
+        {
+          "name": "Privacy Policy",
+          "w": 68,
+          "h": 18
+        },
+        {
+          "name": "Cookie Policy",
+          "w": 67,
+          "h": 18
+        },
+        {
+          "name": "Cookie Preferences",
+          "w": 99,
+          "h": 18
+        },
+        {
+          "name": "Terms and Conditions",
+          "w": 110,
+          "h": 18
+        },
+        {
+          "name": "Disclaimer",
+          "w": 53,
+          "h": 18
+        },
+        {
+          "name": "Copyright and Intellectual Property",
+          "w": 177,
+          "h": 18
+        },
+        {
+          "name": "Consultation Policy",
+          "w": 98,
+          "h": 18
+        },
+        {
+          "name": "Comment Guidelines",
+          "w": 106,
+          "h": 18
+        },
+        {
+          "name": "Privacy Rights and Grievances",
+          "w": 151,
+          "h": 18
+        },
+        {
+          "name": "Accessibility Statement",
+          "w": 120,
+          "h": 18
+        }
+      ],
+      "performance": [
+        {
+          "domContentLoaded": 41.09999999962747,
+          "load": 44.09999999962747
+        }
+      ],
+      "resources": 11500,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "h1": 1,
+      "images": 21,
+      "broken": [],
+      "smallTargets": [
+        {
+          "name": "Home",
+          "w": 32,
+          "h": 43
+        },
+        {
+          "name": "Work",
+          "w": 28,
+          "h": 43
+        },
+        {
+          "name": "Services",
+          "w": 47,
+          "h": 43
+        },
+        {
+          "name": "About",
+          "w": 34,
+          "h": 43
+        },
+        {
+          "name": "Contact",
+          "w": 46,
+          "h": 43
+        },
+        {
+          "name": "The quiet residence",
+          "w": 199,
+          "h": 33
+        },
+        {
+          "name": "Previous image for The quiet residence",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "Next image for The quiet residence",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "Warmth in balance",
+          "w": 186,
+          "h": 33
+        },
+        {
+          "name": "Previous image for Warmth in balance",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "Next image for Warmth in balance",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "The material edit",
+          "w": 167,
+          "h": 33
+        },
+        {
+          "name": "Previous image for The material edit",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "Next image for The material edit",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "An exploration of useful spaces and quiet material contrasts",
+          "w": 668,
+          "h": 22
+        },
+        {
+          "name": "Room for pause",
+          "w": 158,
+          "h": 33
+        },
+        {
+          "name": "Previous image for Room for pause",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "Next image for Room for pause",
+          "w": 36,
+          "h": 44
+        },
+        {
+          "name": "An intimate sample study of comfort, texture and restful lig",
+          "w": 556,
+          "h": 22
+        },
+        {
+          "name": "Explore work",
+          "w": 304,
+          "h": 33
+        },
+        {
+          "name": "Our services",
+          "w": 304,
+          "h": 33
+        },
+        {
+          "name": "The studio",
+          "w": 304,
+          "h": 33
+        },
+        {
+          "name": "Saved designs",
+          "w": 304,
+          "h": 33
+        },
+        {
+          "name": "Design in Sirsa",
+          "w": 304,
+          "h": 33
+        },
+        {
+          "name": "Online consultation",
+          "w": 304,
+          "h": 33
+        },
+        {
+          "name": "Reviews",
+          "w": 304,
+          "h": 33
+        },
+        {
+          "name": "Sitemap",
+          "w": 304,
+          "h": 33
+        },
+        {
+          "name": "Privacy Policy",
+          "w": 68,
+          "h": 18
+        },
+        {
+          "name": "Cookie Policy",
+          "w": 67,
+          "h": 18
+        },
+        {
+          "name": "Cookie Preferences",
+          "w": 99,
+          "h": 18
+        },
+        {
+          "name": "Terms and Conditions",
+          "w": 110,
+          "h": 18
+        },
+        {
+          "name": "Disclaimer",
+          "w": 53,
+          "h": 18
+        },
+        {
+          "name": "Copyright and Intellectual Property",
+          "w": 177,
+          "h": 18
+        },
+        {
+          "name": "Consultation Policy",
+          "w": 98,
+          "h": 18
+        },
+        {
+          "name": "Comment Guidelines",
+          "w": 106,
+          "h": 18
+        },
+        {
+          "name": "Privacy Rights and Grievances",
+          "w": 151,
+          "h": 18
+        },
+        {
+          "name": "Accessibility Statement",
+          "w": 120,
+          "h": 18
+        }
+      ],
+      "performance": [
+        {
+          "domContentLoaded": 57.30000000074506,
+          "load": 57.80000000074506
+        }
+      ],
+      "resources": 11500,
+      "axe": {
+        "violations": [],
+        "incomplete": [
+          "aria-prohibited-attr",
+          "color-contrast"
+        ]
+      }
+    }
+  ],
+  "viewer": {
+    "open": true,
+    "focus": "Close viewer",
+    "pause": "Resume",
+    "pressed": "true",
+    "restored": true
+  },
+  "galleryKeyboardPosition": "2",
+  "errors": [],
+  "detector": {
+    "sourceComponents": [],
+    "urlFailure": "Protocol error: connection closed (os error 10054)",
+    "overlay": false
+  },
+  "viewerSpaceSave": {
+    "before": "false",
+    "after": "false",
+    "pause": "false"
+  }
+}

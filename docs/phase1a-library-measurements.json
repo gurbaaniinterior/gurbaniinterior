@@ -1,0 +1,25 @@
+{
+  "method": "Existing esbuild, bundle/minify browser ESM ES2022, gzip default; library-only with exports retained, no React/wrapper/app code. CSS is distributed source, gzip only. Archives in ignored .tmp; no package installed.",
+  "measurements": [
+    {
+      "name": "embla-carousel@8.6.0",
+      "minifiedBytes": 18306,
+      "gzipBytes": 7619
+    },
+    {
+      "name": "photoswipe-core@5.4.4",
+      "minifiedBytes": 59975,
+      "gzipBytes": 17339
+    },
+    {
+      "name": "photoswipe-lightbox@5.4.4",
+      "minifiedBytes": 14821,
+      "gzipBytes": 4531
+    },
+    {
+      "name": "photoswipe-css@5.4.4",
+      "sourceBytes": 7423,
+      "gzipBytes": 2340
+    }
+  ]
+}

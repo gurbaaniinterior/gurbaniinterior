@@ -1,0 +1,81 @@
+{
+  "commit": "ea59dd6faaabb3a124c7761c7a073fae6c43235a",
+  "source": "https://github.com/lucide-icons/lucide",
+  "method": "12 raw individual upstream SVGs; combined gzip is a lower-bound transport scenario, not a rendered sprite/component bundle",
+  "sourceBytes": 4637,
+  "combinedGzipBytes": 975,
+  "icons": [
+    {
+      "icon": "house",
+      "bytes": 383,
+      "gzipBytes": 242,
+      "sha256": "28216c479005731ef5e382e7d8627eda2b129b019eb1f3d9de9f5915576d448e"
+    },
+    {
+      "icon": "briefcase-business",
+      "bytes": 388,
+      "gzipBytes": 239,
+      "sha256": "98388a2bf7b9d102d77772d125d26f59ea3bed0d8573a5fc8907003099ae9a54"
+    },
+    {
+      "icon": "layers",
+      "bytes": 510,
+      "gzipBytes": 256,
+      "sha256": "ce16d0a955e3581cda17f6b2fd5c5bc2034b405f9cecc31c8ebb8495b4afc1bb"
+    },
+    {
+      "icon": "star",
+      "bytes": 588,
+      "gzipBytes": 333,
+      "sha256": "c59da86b889569387db28e69ad00a89f96af22863ad9eea9aa12c4876a14338c"
+    },
+    {
+      "icon": "user-round",
+      "bytes": 279,
+      "gzipBytes": 201,
+      "sha256": "84870f26f3faf8da45da84174517519e81b9e8f00319c78954fcbb74f50038a1"
+    },
+    {
+      "icon": "heart",
+      "bytes": 373,
+      "gzipBytes": 252,
+      "sha256": "70af5f30be9fcb500b852556b38dcdf8c04a4ba81fd262534fb0336bd39b3b52"
+    },
+    {
+      "icon": "message-circle",
+      "bytes": 347,
+      "gzipBytes": 240,
+      "sha256": "146f39740fe50844394d56ae1f8821937655bcfff3842bf6fe8ffc0bcd324076"
+    },
+    {
+      "icon": "bookmark",
+      "bytes": 342,
+      "gzipBytes": 233,
+      "sha256": "1d5023760db81f21c3b5a63f012ef540acc01932731c733e4645012a876d39f4"
+    },
+    {
+      "icon": "share-2",
+      "bytes": 418,
+      "gzipBytes": 237,
+      "sha256": "de283acf45610a564ade56bc55bb94e7cf4040bc942efe9163fd98cdfe07672c"
+    },
+    {
+      "icon": "x",
+      "bytes": 260,
+      "gzipBytes": 182,
+      "sha256": "4a9cdab38fbb96162e7dace28e33f4ca0e49d8963a6162abc3d4691b7d675117"
+    },
+    {
+      "icon": "play",
+      "bytes": 306,
+      "gzipBytes": 218,
+      "sha256": "d7c34786135922a92b6896f6c2384ceeb0346afbf6041dc79982011411409833"
+    },
+    {
+      "icon": "volume-x",
+      "bytes": 443,
+      "gzipBytes": 275,
+      "sha256": "f382e421b7aae01172989f2b749ee87e44c0c82c16970b13a9ad5a323b613be0"
+    }
+  ]
+}

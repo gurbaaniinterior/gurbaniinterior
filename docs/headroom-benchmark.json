@@ -1,0 +1,12 @@
+{
+  "kind": "offline-synthetic-not-codex",
+  "tokenizer": "gpt-4o o200k_base; verify no estimation warning in run output",
+  "tokens_before": 5623,
+  "tokens_after": 2233,
+  "tokens_saved": 3390,
+  "fraction_removed": 0.6028810243642184,
+  "elapsed_ms": 1424.64,
+  "error_marker_retained": true,
+  "retrieval_overhead": "not measured; no retrieval performed",
+  "excludes": "provider usage, retrieval tokens, cache effects and answer accuracy"
+}
