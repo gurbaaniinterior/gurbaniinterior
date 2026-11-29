@@ -447,3 +447,91 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
     .querySelectorAll('.editorial picture, .consult-preview picture')
     .forEach((el) => reveal.observe(el));
 }
+// Work discovery is progressive enhancement; the complete collection is crawlable.
+const discovery = $('[data-discovery]');
+if (discovery) {
+  discovery.hidden = false;
+  const input = $<HTMLInputElement>('[data-search-input]');
+  let selected = new URLSearchParams(location.search).get('category') ?? 'All';
+  const filters = $$<HTMLButtonElement>('[data-filter]');
+  if (!filters.some((button) => button.dataset.filter === selected))
+    selected = 'All';
+  function filterStudies() {
+    const term = input.value.trim().toLocaleLowerCase();
+    let count = 0;
+    $$<HTMLElement>('.explore-grid [data-project]').forEach((card) => {
+      card.hidden = !(
+        (selected === 'All' || card.dataset.category === selected) &&
+        (card.dataset.search ?? '').includes(term)
+      );
+      if (!card.hidden) count++;
+    });
+    filters.forEach((button) =>
+      button.setAttribute(
+        'aria-pressed',
+        String(button.dataset.filter === selected),
+      ),
+    );
+    $('[data-result-count]').textContent =
+      `${count} sample ${count === 1 ? 'study' : 'studies'}`;
+    $('[data-filter-empty]').hidden = count > 0;
+  }
+  filters.forEach((button) =>
+    button.addEventListener('click', () => {
+      selected = button.dataset.filter!;
+      filterStudies();
+    }),
+  );
+  input.addEventListener('input', filterStudies);
+  $('[data-filter-reset]').addEventListener('click', () => {
+    selected = 'All';
+    input.value = '';
+    filterStudies();
+    input.focus();
+  });
+  filterStudies();
+}
+// User-requested, project-specific full-screen gallery; originals stay outside the repo.
+$$<HTMLButtonElement>('[data-expand]').forEach((button) =>
+  button.addEventListener('click', () => {
+    const project = projects.find(
+      (item) => item.slug === button.dataset.expand,
+    )!;
+    const content = openUtility(project.title);
+    utility.classList.add('photo-dialog');
+    const photo = document.createElement('img');
+    const caption = document.createElement('p');
+    caption.setAttribute('role', 'status');
+    const controls = document.createElement('div');
+    controls.className = 'photo-controls';
+    let position = 0;
+    function renderPhoto() {
+      photo.src = imageUrl(project.images[position]!);
+      photo.alt = `Stock sample inspiration for ${project.title}, image ${position + 1}; not studio work.`;
+      caption.textContent = `${position + 1} / ${project.images.length} · Stock inspiration, not studio work`;
+    }
+    for (const [label, step] of [
+      ['Previous image', -1],
+      ['Next image', 1],
+    ] as const) {
+      const control = document.createElement('button');
+      control.className = 'button';
+      control.textContent = label;
+      control.addEventListener('click', () => {
+        position =
+          (position + step + project.images.length) % project.images.length;
+        renderPhoto();
+      });
+      controls.append(control);
+    }
+    const enquiry = document.createElement('a');
+    enquiry.href = `/contact/?project=${project.slug}`;
+    enquiry.textContent = 'Enquire about this direction';
+    enquiry.className = 'text-link';
+    content.append(photo, caption, controls, enquiry);
+    renderPhoto();
+  }),
+);
+utility.addEventListener('close', () =>
+  utility.classList.remove('photo-dialog'),
+);

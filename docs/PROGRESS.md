@@ -88,3 +88,11 @@ Screenshots inspected and mobile heading spacing/feed rhythm corrected. Evidence
 Remaining: owner design approval, authentic media/business details, real-device/assistive-technology checks and licensed playable video. Stop for design review; production backend remains unauthorised. Existing loopback preview was already running and reused; no unrelated process was stopped. Preview: http://localhost:4321/ ; restart with npm.cmd run build then npm.cmd run preview.
 
 Phase 1C closeout: final source check/build/lint/format passed; eight-width responsive/interaction/screenshot QA passed after the last spacing fixes. Final single mobile Lighthouse confirmation: performance 99, accessibility/best practices 100, LCP 2.184s, CLS 0.000390, transfer 329,008 bytes; three-run set immediately before final cosmetic adjustments was 99/99/99. Latest client bundle 4,213 gzip bytes, CSS 6,687 gzip bytes. Redacted source secret scan passed. No WCAG certification or field INP claim. Preview remains available on the pre-existing local server. Await design review.
+
+## Phase 1D — 29 November 2026
+
+Implemented local creative redesign: photographic desktop sequence, compact mobile journal/Explore, filters/search, full-screen project galleries, related studies and consultation FAQs. Shared static routes, security/noindex and disabled business endpoints preserved. Evidence: phase1d-qa/REVIEW.md and before/after screenshot folders. Three cold mobile Lighthouse performance scores 98/100/100; axe zero violations on ten representative route/viewport combinations. Stop for owner design review.
+
+## Phase 1E — 29 November 2026
+
+Implemented Rooms of possibility: new amber/violet/chocolate/sky visual system, dimensional photographic hero, horizontal desktop exhibition, native input/scroll motion and a complete shared secondary-page/dialog/form treatment. Captured before/initial/after at 390, 768 and 1440px and desktop/mobile local walkthroughs. Four tests, full check/lint and the existing 87 route assertions passed. Disabled submissions, static routes, noindex and Cloudflare architecture preserved. Full results: phase1e-qa/REVIEW.md. Stop for visual review.

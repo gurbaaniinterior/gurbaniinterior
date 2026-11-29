@@ -1,0 +1,94 @@
+{
+  "results": [
+    {
+      "width": 320,
+      "headings": [
+        {
+          "width": 234,
+          "text": "Residential interiors"
+        },
+        {
+          "width": 234,
+          "text": "Architectural design"
+        },
+        {
+          "width": 234,
+          "text": "Commercial interiors"
+        },
+        {
+          "width": 234,
+          "text": "3D visualisation"
+        }
+      ],
+      "violations": []
+    },
+    {
+      "width": 390,
+      "headings": [
+        {
+          "width": 304,
+          "text": "Residential interiors"
+        },
+        {
+          "width": 304,
+          "text": "Architectural design"
+        },
+        {
+          "width": 304,
+          "text": "Commercial interiors"
+        },
+        {
+          "width": 304,
+          "text": "3D visualisation"
+        }
+      ],
+      "violations": []
+    },
+    {
+      "width": 768,
+      "headings": [
+        {
+          "width": 308.609375,
+          "text": "Residential interiors"
+        },
+        {
+          "width": 308.609375,
+          "text": "Architectural design"
+        },
+        {
+          "width": 308.609375,
+          "text": "Commercial interiors"
+        },
+        {
+          "width": 308.609375,
+          "text": "3D visualisation"
+        }
+      ],
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "headings": [
+        {
+          "width": 699.984375,
+          "text": "Residential interiors"
+        },
+        {
+          "width": 699.984375,
+          "text": "Architectural design"
+        },
+        {
+          "width": 699.984375,
+          "text": "Commercial interiors"
+        },
+        {
+          "width": 699.984375,
+          "text": "3D visualisation"
+        }
+      ],
+      "violations": []
+    }
+  ],
+  "magnetic": "-4px -2px",
+  "skipLink": "passed"
+}

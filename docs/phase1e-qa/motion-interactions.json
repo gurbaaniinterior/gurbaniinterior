@@ -1,0 +1,16 @@
+{
+  "pointer": "4px 2px",
+  "scrollBefore": "matrix3d(0.994829, -0.052336, 0.0870363, -5.80242e-05, 0.0521368, 0.99863, 0.00456138, -3.04092e-06, -0.0871557, 0, 0.996195, -0.00066413, 0, 0, 0, 1)",
+  "scrollAfter": "matrix3d(1.03305, -0.035069, 0.0583949, -3.89299e-05, 0.0350131, 1.0347, 0.00197917, -1.31945e-06, -0.0564365, 0, 0.998406, -0.000665604, 0, 0, 0, 1)",
+  "exhibition": 893,
+  "form": "disabled, project context preserved",
+  "desktopVideo": "walkthrough/desktop.webm",
+  "touchGallery": 356,
+  "mobile": "tap/story/save/search/reset/category and saved collection passed",
+  "mobileVideo": "walkthrough/mobile.webm",
+  "reduced": {
+    "animation": "none",
+    "transform": "none"
+  },
+  "nojs": "4 crawlable studies, noindex, 320px reflow"
+}

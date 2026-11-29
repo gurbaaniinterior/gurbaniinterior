@@ -1,3 +1,30 @@
+# Current visual system: Phase 1E — pending visual review
+
+29 November 2026. The owner authorised replacement of the Phase 1D palette and presentation. Current concept and composition contract: DESIGN.md. Existing architectural, legal, security and acceptance budgets below remain unchanged.
+
+- Base: cream #F7EFDF / chocolate #2A1814. Chapter accents: amber #FFC15E, violet #4930A5, sky #C6DEF0 and pink #F1C7D4; functional sea green #155B52 and berry #9B275B. No colour filtering of architectural photographs.
+- Recast the licensed self-hosted Manrope into oversized 600 display, compact 600 controls and readable 400 prose. No new font downloads or packages.
+- Desktop: dimensional photographic installation, bounded pointer depth, native scroll-linked perspective/type, unequal horizontal exhibition and colour-specific chapters. Mobile: compact installation, colourful stories, tactile feed/Explore cards, consistent five-action rows and translucent five-tab navigation.
+- Forms retain clear persistent labels and disabled prototype fields. Dialogs, saved/empty states, profile, reviews, service/project pages, preferences and 404 share the new system. No multistep form is justified while submission is disabled.
+- Motion has no idle loop, smooth-scroll replacement, WebGL engine or external dependency. Reduced motion/touch use simpler states. Caption disclosures have 44px minimum height. Narrow Explore action widths remain 25–28px, meeting the 24px floor but below the preferred 44px.
+- Evidence: phase1e-qa/ before, initial and after screenshots; walkthrough/ local WebM recordings; raw Lighthouse and interaction JSON. Manual single-context critique uses actual renders; Impeccable engine and Headroom remain unavailable. No backend/publication authorised. Stop for owner visual review.
+
+---
+
+# Current visual system: Phase 1D — pending owner review
+
+29 November 2026. Phase 1C visuals are superseded by this local redesign; architecture and all historical acceptance budgets below remain in force.
+
+- Canvas #F6F6F0, quiet surface #EBEDE2, ink #0C0C0C. Shadow of Night #20434F supports focus and selected discovery; Fig Cluster #704052 marks liked state; Forrester #3E4F43 supports secondary actions. Dark colours remain selective.
+- Retain the self-hosted OFL Manrope alternative to commercial Neue Montreal. One 14,108-byte font; contemporary sans display, -0.035 to -0.04em tracking, 96px desktop cap, compact mobile headings and 16px base. No new fonts/packages.
+- Desktop: floating translucent navigation over a near-viewport photographic opening, paired consultation/discovery CTAs, unequal editorial project plates, a full-width material moment, interactive category plates and a concise final consultation/FAQ composition.
+- Mobile: 540px feed maximum, 16px gutters, compact header/stories, consistent actions (like/comment/enquire/share left, save right), glass image controls, native full-screen photo/story/reel dialogs and five-tab safe-area navigation. Work is a two-column Explore collection with accessible search, category pressed states, live counts and empty/reset paths. Narrow grid actions use 30px targets; full feed targets are 44px.
+- Native CSS scroll timelines create one bounded architectural aperture moment and subtle image drift. Natural scrolling, static visible content and reduced-motion alternatives remain mandatory. Translucency is reserved for navigation and media controls.
+- Shared crawlable content/permanent URLs, development noindex, legal drafts and disabled personal-data collection remain intact. Stock studies, repeated story thumbnails and poster-only reels remain explicit limitations.
+- Evidence and manual Impeccable critique/audit limitations: docs/phase1d-qa/REVIEW.md. Stop for design review; no production backend or publication is authorised.
+
+---
+
 # Current visual system: Phase 1C
 
 28 November 2026. Phase 1B visuals rejected; this section supersedes their palette, serif typography and compositions. Architecture, interactions, accessibility and performance budgets below remain mandatory.

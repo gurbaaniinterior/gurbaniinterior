@@ -69,3 +69,11 @@ The native-first decision is validated by a 4,123-byte gzip client bundle and ob
 ## Phase 1C visual supersession
 
 The owner rejected Phase 1B visuals. Adopt White Design/Artifice, existing licensed Manrope as a sans-serif alternative, cached Lucide SVGs and separate compact-mobile/immersive-desktop compositions. Preserve all architecture, noindex, interactions, content rights and performance gates. No new runtime dependencies or backend scope. Await design review.
+
+## Phase 1D — 29 November 2026
+
+User authorised a local frontend redesign, superseding rejected Phase 1C visuals. Retain licensed Manrope, existing Lucide set, static Astro and native CSS/browser motion; no new packages. Separate mobile Explore composition from the journal using the same project data and URLs. Add device-local discovery and native project galleries; no backend activation. User declined critique sub-agents; manual single-context Impeccable review is disclosed because the bundled engine is unavailable. Scope ends at owner design review.
+
+## Phase 1E — 29 November 2026
+
+Owner authorised an expressive replacement of Phase 1D visual identity within local frontend scope. Use an architectural exhibition metaphor with native CSS perspective, scroll/view timelines, and finite pointer updates. Keep Astro, existing licensed Manrope/Lucide/public derivatives and all data/privacy restrictions. No GSAP/Three.js, new dependencies or remote media are needed. Keep the mobile journal and five tabs; desktop collection gains native horizontal navigation. Independent-agent critique remains declined; manual visual review is disclosed. No production/backend/publication approval is inferred.
