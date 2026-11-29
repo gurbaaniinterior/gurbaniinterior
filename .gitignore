@@ -24,3 +24,71 @@ auth.json
 *session*
 __pycache__/
 *.pyc
+# Internal documentation
+/docs/
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+
+# AI development tools and skills
+.agents/
+.codex/
+.claude/
+.cursor/
+.headroom/
+
+# Development environment
+.venv/
+.venv-dev/
+.tools/
+node_modules/
+
+# Build files and caches
+dist/
+build/
+.astro/
+.wrangler/
+.cache/
+.tmp/
+temp/
+tmp/
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+*.pem
+*.key
+
+# Testing and audit reports
+coverage/
+test-results/
+playwright-report/
+playwright/.cache/
+.lighthouseci/
+screenshots/
+reports/
+*.log
+
+# Original media and archives
+originals/
+raw-media/
+media-downloads/
+downloads/
+*.zip
+*.7z
+*.rar
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
