@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "gurbaniinterior",
+  "compatibility_date": "2026-11-27",
+  // Unapproved content: no public hostname or route. Configure Access before
+  // separately authorising any review hostname. No application Worker is shipped.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [],
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+  },
+  "observability": { "enabled": false },
+}

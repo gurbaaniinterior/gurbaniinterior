@@ -41,9 +41,12 @@ try {
   );
   const html = await page.text();
   assert.match(html, /noindex,nofollow/);
-  assert.ok(!html.includes('<script'));
+  // The static Astro frontend now has progressive client-side interactions.
+  // Require crawlable content rather than the obsolete Phase 0 zero-script rule.
+  assert.match(html, /<main\b/);
+  assert.match(html, /<h1\b/);
   console.log(
-    'PASS: static HTML with zero client scripts; Hono health; local D1 read; local R2 read; admin denied; unknown API 404.',
+    'PASS: crawlable static HTML; Hono health; local D1 read; local R2 read; admin denied; unknown API 404.',
   );
 } finally {
   await worker.stop();
