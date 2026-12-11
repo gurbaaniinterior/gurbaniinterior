@@ -28,7 +28,7 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
-      - run: npx wrangler deploy --config wrangler.preview.jsonc --dry-run
+      - run: npm run preview:dry-run
       - run: node scripts/seed-poc.mjs
       - run: npm run poc
       - run: npm audit --audit-level=high

@@ -1,5 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
+  // Select explicitly with --config wrangler.preview.jsonc; wrangler.jsonc is local-only.
   "name": "gurbaniinterior",
   "compatibility_date": "2026-11-27",
   // Unapproved content: no public hostname or route. Configure Access before

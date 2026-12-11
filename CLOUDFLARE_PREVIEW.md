@@ -7,7 +7,13 @@ Cloudflare Workers Builds settings (repository root):
 
 - Build command: `npm run build`
 - Deploy command, only after owner approval: `npx wrangler deploy --config wrangler.preview.jsonc`
+- Dry-run command: `npm run preview:dry-run`
 - Worker name: `gurbaniinterior`
+
+Replace the default `npx wrangler deploy` in Cloudflare Workers Builds with the
+explicit deploy command above. The default selects the local fixture config.
+If non-production branches are enabled, their deploy command must also explicitly
+select `wrangler.preview.jsonc`; leave automatic deployments disabled until approved.
 
 Windows equivalents:
 
