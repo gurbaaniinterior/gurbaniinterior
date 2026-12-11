@@ -1,56 +1,57 @@
-# Static Cloudflare preview
+# Static Cloudflare review deployment
 
-Use `wrangler.preview.jsonc` for the unapproved Astro preview. The existing
-`wrangler.jsonc` remains the local D1/R2 fixture configuration.
+The default `wrangler.jsonc` deploys only Astro's `dist/` assets as
+`gurbaniinterior`. No application Worker entry point, D1/R2 bindings,
+placeholder database ID or environment variables. Existing optimised media stays
+in `public/` and is copied by Astro. No new storage service or billing is required
+by this configuration. `wrangler.preview.jsonc` remains a compatibility alias.
 
 Cloudflare Workers Builds settings (repository root):
 
-- Build command: `npm run build`
-- Deploy command, only after owner approval: `npx wrangler deploy --config wrangler.preview.jsonc`
-- Dry-run command: `npm run preview:dry-run`
 - Worker name: `gurbaniinterior`
+- Build command: `npm run build`
+- Deploy command, only after approval: `npx wrangler deploy`
+- Validation command: `npx wrangler deploy --dry-run`
+- Remove older deploy-command overrides selecting the local configuration.
+- Leave automatic deployments disabled until owner approval.
 
-Replace the default `npx wrangler deploy` in Cloudflare Workers Builds with the
-explicit deploy command above. The default selects the local fixture config.
-If non-production branches are enabled, their deploy command must also explicitly
-select `wrangler.preview.jsonc`; leave automatic deployments disabled until approved.
-
-Windows equivalents:
+Windows verification:
 
 ```powershell
 npm.cmd run build
-npx.cmd wrangler deploy --config wrangler.preview.jsonc --dry-run
-# Only after deployment approval:
-npx.cmd wrangler deploy --config wrangler.preview.jsonc
+npx.cmd wrangler deploy --dry-run
 ```
 
-Workers Static Assets serves `dist/` with canonical directory trailing slashes
-and `404.html` for unknown paths. No application entry point, D1/R2 binding,
-local environment variables or fixture API is deployed. `public/_headers` is
-copied into `dist/` by Astro; CSP, security headers and `X-Robots-Tag` remain
-in force, alongside HTML noindex metadata.
+`auto-trailing-slash` preserves canonical HTML routing; `404-page` serves the
+custom `404.html` with HTTP 404. Shared CSP/security/noindex headers are copied
+unchanged from `public/_headers`; HTML noindex remains enabled.
 
-Privacy is closed by default: `workers_dev: false`, `preview_urls: false`, and
-`routes: []`. No publicly accessible review URL is enabled by this configuration.
-Before sharing a hostname, configure and verify Cloudflare Access protection,
-then separately approve the required routing change. Noindex is not access control.
-Existing account-side exposure or Access policies have not been inspected or changed.
-No deployment or push was performed.
+## Review access gate
 
-Verification: 29-page build and deployment dry run passed; Wrangler reported
-116 asset files and no bindings. Actual local Wrangler CLI responses preserved
-headers/noindex on normal pages and custom 404s, including excluded API/admin
-paths. The temporary verification server was stopped.
+Both deployment configs keep `workers_dev: false`, `preview_urls: false` and
+`routes: []`. No review URL is activated. Noindex is not access control.
+Before any approved deployment, inspect account-side existing routes, custom
+domains and version/deployment URLs; repository configuration alone cannot
+verify those settings. Configure Cloudflare Access for the entire chosen review
+hostname with an explicit reviewer allowlist and no bypass policy, then separately
+approve enabling that hostname. Verify unsigned requests cannot retrieve HTML or
+media, an allowed reviewer can sign in, an unlisted reviewer is denied, and
+alternate hostnames do not expose assets. Access setup, live bypass checks and
+publication remain pending approval/account access. No cloud settings changed.
 
-An isolated source copy without docs, AI skills or environment files passed
-check, lint, four tests, build, local-only fixture seed/proof and preview dry run.
-Installed dependencies were reused; a fresh npm install, network audit, history
-secret scan and hosted GitHub Actions run were not repeated. CI does not import
-docs or AI skills. The obsolete zero-client-script proof assertion was replaced
-with checks for crawlable main/heading HTML. CI now also runs the preview dry run.
-Commit the new configuration together with these CI/proof changes when approved;
-ignored documentation is not a build input.
+## Local fixtures and future backend
 
-References: [static routing](https://developers.cloudflare.com/workers/static-assets/routing/static-site-generation/),
-[asset headers](https://developers.cloudflare.com/workers/static-assets/headers/),
-[workers.dev access](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/).
+`wrangler.local.jsonc` preserves the existing local-only D1/R2 proof. Never
+deploy it. `npm run dev:worker`, `node scripts/seed-poc.mjs` and `npm run poc`
+select it explicitly and use local emulation. No cloud database or bucket is
+created. CI seeds only local fixtures; its dry run uses the default static
+configuration. Ignored docs, AI skills and environment files are not CI build inputs.
+
+Supabase Free is the preferred future database and authentication provider,
+superseding earlier proposed production D1/R2 backend choices. Planning only:
+no SDK, account, credentials, connection, schema or authentication implementation.
+Reassess free-tier limits and security requirements when backend work is
+separately authorised; no paid service is approved.
+
+References: [static routing and custom 404](https://developers.cloudflare.com/workers/static-assets/routing/static-site-generation/),
+[review URL access controls](https://developers.cloudflare.com/workers/configuration/routing/workers-dev/).

@@ -3,7 +3,12 @@ import { mkdir, writeFile } from 'node:fs/promises';
 const run = (args) => {
   const r = spawnSync(
     process.execPath,
-    ['node_modules/wrangler/bin/wrangler.js', ...args],
+    [
+      'node_modules/wrangler/bin/wrangler.js',
+      ...args,
+      '--config',
+      'wrangler.local.jsonc',
+    ],
     {
       stdio: 'inherit',
       env: {

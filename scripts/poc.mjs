@@ -4,7 +4,7 @@ process.env.WRANGLER_SEND_METRICS = 'false';
 const { unstable_dev } = await import('wrangler');
 // All bindings are local. Never add remote:true or real resource IDs here.
 const worker = await unstable_dev('worker/index.ts', {
-  config: 'wrangler.jsonc',
+  config: 'wrangler.local.jsonc',
   local: true,
   persist: true,
   persistTo: '.wrangler/state',
